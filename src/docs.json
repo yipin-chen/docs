@@ -13,8 +13,8 @@
     "dark": "/images/brand/langchain-docs-lilac.svg"
   },
   "favicon": {
-    "light": "/images/brand/docs-favicon.svg",
-    "dark": "/images/brand/docs-favicon.svg"
+    "light": "/images/brand/docs-favicon.png",
+    "dark": "/images/brand/docs-favicon.png"
   },
   "fonts": {
     "heading": {
@@ -102,7 +102,7 @@
     }
   },
   "banner": {
-    "content": "LangGraph Platform is now part of [LangSmith](/langsmith/home). Check out the [Changelog](https://changelog.langchain.com/announcements/product-naming-changes-langsmith-deployment-and-langsmith-studio) for more information.",
+    "content": "We've raised a $125M Series B to build the platform for agent engineering. [Read more](https://blog.langchain.com/series-b/?utm_medium=internal&utm_source=docs&utm_campaign=q4-2025_october-launch-week_aw).",
     "dismissible": true
   },
   "navbar": {
@@ -372,7 +372,8 @@
                     "pages": [
                       "oss/python/reference/langchain-python",
                       "oss/python/reference/langgraph-python",
-                      "oss/python/reference/integrations-python"
+                      "oss/python/reference/integrations-python",
+                      "oss/python/reference/deepagents-python"
                     ]
                   },
                   {
@@ -668,8 +669,9 @@
                     "pages": [
                       "oss/javascript/langchain/knowledge-base",
                       "oss/javascript/langchain/rag",
-                      "oss/javascript/langgraph/agentic-rag",
-                      "oss/javascript/langchain/sql-agent"
+                      "oss/javascript/langchain/sql-agent",
+                      "oss/javascript/langchain/supervisor",
+                      "oss/javascript/langgraph/agentic-rag"
                     ]
                   },
                   {
@@ -792,7 +794,7 @@
       },
       {
         "product": "LangSmith",
-        "icon": "rocket",
+        "icon": "screwdriver-wrench",
         "description": "LLM observability, evaluation, and deployment",
         "tabs": [
           {
@@ -846,6 +848,7 @@
                       "langsmith/data-purging-compliance"
                     ]
                   },
+                  "langsmith/scalability-and-resilience",
                   "langsmith/authentication-methods",
                   "langsmith/faq",
                   "langsmith/regions-faq",
@@ -1137,6 +1140,13 @@
               "langsmith/local-server",
               "langsmith/app-development",
               {
+                "group": "Deploy to Cloud",
+                "pages": [
+                  "langsmith/deployment-quickstart",
+                  "langsmith/deploy-to-cloud"
+                ]
+              },
+              {
                 "group": "Configure for deployment",
                 "pages": [
                   "langsmith/application-structure",
@@ -1161,7 +1171,8 @@
                     "langsmith/graph-rebuild",
                     "langsmith/use-remote-graph",
                     "langsmith/semantic-search",
-                    "langsmith/configure-ttl"
+                    "langsmith/configure-ttl",
+                    "langsmith/cicd-pipeline-example"
                   ]
               },
               {
@@ -1267,16 +1278,8 @@
               {
                 "group": "Overview",
                 "pages": [
-                  "langsmith/hosting"
-                ]
-              },
-              {
-                "group": "Cloud",
-                "pages": [
-                  "langsmith/cloud",
-                  "langsmith/deployment-quickstart",
-                  "langsmith/deploy-to-cloud",
-                  "langsmith/cloud-architecture-and-scalability"
+                  "langsmith/hosting",
+                  "langsmith/cloud"
                 ]
               },
               {
@@ -1312,8 +1315,7 @@
                           "langsmith/self-host-organization-charts",
                           "langsmith/langsmith-managed-clickhouse",
                           "langsmith/self-host-ingress",
-                          "langsmith/self-host-mirroring-images",
-                          "langsmith/scalability-and-resilience"
+                          "langsmith/self-host-mirroring-images"
                         ]
                       }
                     ]
@@ -1371,6 +1373,13 @@
                 ]
               }
             ]
+          },
+          {
+            "tab": "Agent Builder",
+            "pages": [
+              "langsmith/agent-builder",
+              "langsmith/agent-builder-setup"
+            ]
           }
         ]
       }
@@ -1387,6 +1396,14 @@
     }
   },
   "redirects": [
+  {
+    "source": "/langsmith/cloud-architecture-and-scalability",
+    "destination": "/langsmith/cloud#cloud-architecture-and-scalability"
+  },
+  {
+    "source": "/langsmith/reference-overview",
+    "destination": "/langsmith/home"
+  },
   {
     "source": "/oss/python/langchain-agents",
     "destination": "/oss/python/langchain/agents"
@@ -1494,6 +1511,14 @@
   {
     "source": "/oss/python/deepagents/index",
     "destination": "/oss/python/deepagents/overview"
+  },
+  {
+    "source": "/oss/python/integrations/document_loaders/azure_blob_storage_container",
+    "destination": "/oss/python/integrations/document_loaders/azure_blob_storage"
+  },
+  {
+    "source": "/oss/python/integrations/document_loaders/azure_blob_storage_file",
+    "destination": "/oss/python/integrations/document_loaders/azure_blob_storage"
   }
 ]
 }
