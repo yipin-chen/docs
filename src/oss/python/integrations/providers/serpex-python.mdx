@@ -13,14 +13,3 @@ This page covers how to use the Serpex search APIs within LangChain.
 ### Tool
 
 For usage examples and reference for the Serpex wrappers and tools, see [the Serpex tools page](/oss/python/integrations/tools/serpex_search_python).
-
-### Tool (Agent)
-
-You can also load Serpex as a Tool to use with an Agent:
-
-```python
-from langchain_community.agent_toolkits.load_tools import load_tools
-tools = load_tools(["serpex_search_python"])
-```
-
-For more information on loading tools, see [the tools documentation](/oss/integrations/tools).
