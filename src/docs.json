@@ -230,11 +230,11 @@
                       "group": "Capabilities",
                       "pages": [
                         "oss/python/langgraph/persistence",
+                        "oss/python/langgraph/add-memory",
                         "oss/python/langgraph/durable-execution",
                         "oss/python/langgraph/streaming",
                         "oss/python/langgraph/interrupts",
                         "oss/python/langgraph/use-time-travel",
-                        "oss/python/langgraph/add-memory",
                         "oss/python/langgraph/use-subgraphs"
                       ]
                     },
@@ -566,11 +566,11 @@
                       "group": "Capabilities",
                       "pages": [
                         "oss/javascript/langgraph/persistence",
+                        "oss/javascript/langgraph/add-memory",
                         "oss/javascript/langgraph/durable-execution",
                         "oss/javascript/langgraph/streaming",
                         "oss/javascript/langgraph/interrupts",
                         "oss/javascript/langgraph/use-time-travel",
-                        "oss/javascript/langgraph/add-memory",
                         "oss/javascript/langgraph/use-subgraphs"
                         ]
                     },
