@@ -12,6 +12,7 @@ uv run python pipeline/tools/partner_pkg_table.py
 """
 
 from pathlib import Path
+from typing import Optional
 
 import yaml
 
@@ -65,7 +66,7 @@ def _get_type(package: dict) -> str:
     return "third-party"
 
 
-def _enrich_package(p: dict) -> dict | None:
+def _enrich_package(p: dict) -> Optional[dict]:
     """Enrich package metadata with additional fields.
 
     Args:

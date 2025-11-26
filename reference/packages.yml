@@ -778,3 +778,14 @@ packages:
   path: libs/voyageai
   downloads: 55000
   downloads_updated_at: "2025-11-10T00:06:22.543193+00:00"
+- name: langchain-serpex-python
+  name_title: Serpex
+  repo: divyeshradadiya/langchain-serpex-python
+  js: langchain-serpex-js
+  downloads: 1000
+  downloads_updated_at: "2025-10-30T00:00:00.000000+00:00"
+- name: langchain-serpex-js
+  name_title: Serpex
+  repo: divyeshradadiya/langchain-serpex-js
+  downloads: 1000
+  downloads_updated_at: "2025-10-30T00:00:00.000000+00:00"
