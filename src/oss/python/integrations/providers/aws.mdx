@@ -287,6 +287,53 @@ vds = InMemoryVectorStore.from_documents(
 ```
 See a [usage example](/oss/integrations/vectorstores/memorydb).
 
+### Amazon ElastiCache for Valkey
+
+[Amazon ElastiCache for Valkey](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/engine-versions.html) is a fully
+managed, Valkey-compatible caching service that delivers ultra-fast performance. Valkey supports native vector search
+capabilities to store, index and search over vector embeddings with microsecond latency an up to 99% recall.
+
+We need to install the `langchain-aws` and `valkey-glide` packages:
+
+<CodeGroup>
+```bash pip
+    pip install langchain-aws valkey-glide
+```
+
+```bash uv
+    uv add langchain-aws valkey-glide
+```
+</CodeGroup>
+
+See an usage example [here](https://github.com/langchain-ai/langchain-aws/blob/main/libs/langgraph-checkpoint-aws/README.md#7-valkey-store-for-document-storage).
+
+For a demo reference, check [this Jupyter Notebook](https://github.com/langchain-ai/langchain-aws/blob/main/samples/memory/valkey_store.ipynb)
+
+### Amazon Aurora PostgreSQL (pgvector)
+
+[Amazon Aurora PostgreSQL-Compatible Edition](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Reference.html) with
+the [pgvector](https://github.com/pgvector/pgvector) extension provides a powerful solution for storing and searching vector embeddings. `pgvector` adds
+the ability to store, and search over ML-generated vector embeddings, supporting both exact and approximate near neighbor search.
+
+Developers can use Aurora PostgreSQL with `pgvector` as a unified store for both RAG retrieval and agentic long-term memory, 
+simplifying architecture by consolidating semantic search capabilities in a single managed database.
+
+To leverage this integration, we need to install the `langchain-postgres` package:
+
+<CodeGroup>
+```bash pip
+    pip install langchain-postgres
+```
+
+```bash uv
+    uv add langchain-postgres
+```
+</CodeGroup>
+
+Refer to [pgvector integration documentation](https://docs.langchain.com/oss/python/integrations/vectorstores/pgvector) for detailed usage instructions.
+
+For a comprehensive guide on using `pgvector` with Aurora PostgreSQL for RAG applications, consider reading [this AWS Blog post](https://aws.amazon.com/blogs/database/leverage-pgvector-and-amazon-aurora-postgresql-for-natural-language-processing-chatbots-and-sentiment-analysis/).
+
 ## Retrievers
 
 ### Amazon Kendra
