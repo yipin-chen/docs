@@ -177,6 +177,34 @@ See a [usage example](/oss/integrations/document_loaders/glue_catalog).
 from langchain_community.document_loaders.glue_catalog import GlueCatalogLoader
 ```
 
+## Memory
+> You can use AWS databases to store LangGraph checkpointers.  These could include `Amazon DynamoDB`, `Amazon Aurora`, or `ElastiCache for Valkey`.
+
+### Overview
+> LangGraph checkpointers are used to save the state of a LangGraph thread at its current point in time.  
+> This allows you to pause and resume threads, or to recover from failures without losing progress.
+> Refer to the [LangGraph Checkpointers documentation](/guides/langgraph/checkpointers/) for more information.
+
+### DynamoDB Checkpointer
+> If your preferred database is DynamoDB, you can integrate the Dynamo DB Checkpointer for LangGraph.
+> See a [usage example](https://github.com/langchain-ai/langchain-aws/blob/main/libs/langgraph-checkpoint-aws/README.md#4-dynamodb-checkpoint-storage).
+
+> For a demo, refer to this [Jupiter Notebook](https://github.com/langchain-ai/langchain-aws/blob/main/samples/memory/dynamodb_saver.ipynb)
+
+### Valkey Checkpointer
+> If your preferred database is ElastiCache for Valkey, you can integrate the Valkey Checkpointer for LangGraph.
+> See a [usage example](https://github.com/langchain-ai/langchain-aws/blob/main/libs/langgraph-checkpoint-aws/README.md#5-valkey-checkpoint-storage).
+
+> For a demo, refer to this [Jupiter Notebook](https://github.com/langchain-ai/langchain-aws/blob/main/samples/memory/valkey_saver.ipynb)
+
+### Aurora Checkpointer
+> If your preferred database is Amazon Aurora, you can integrate the Aurora Checkpointer for LangGraph.
+> See the [reference documentation](https://reference.langchain.com/python/langgraph/checkpoints/#langgraph.checkpoint.postgres).
+
+```python
+from langchain_community.langgraph.checkpointers.dynamodb_checkpointer import DynamoDBCheckpointer
+
+
 ## Vector stores
 
 ### Amazon OpenSearch Service
